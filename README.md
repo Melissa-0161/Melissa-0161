@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Melissa 👋
 
-<!--
-**Melissa-0161/Melissa-0161** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creo **sistemas a la medida** para negocios — software que hace
+exactamente lo que cada negocio necesita, ni más ni menos.
 
-Here are some ideas to get you started:
+### Elaynex
+> *Tu negocio es único, tu sistema también debe serlo.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 Construyo con **Supabase**, **Cloudflare** y **JavaScript**,
+apoyándome en IA para crear sistemas reales.
+📍 Ecuador
+
+### Proyecto destacado
+**[GYMBOX](https://github.com/Melissa-0161/GYMBOX)** — sistema de
+gestión para gimnasios: cobros, membresías, control de deudas,
+inventario y reportes. En uso real en un gimnasio.
+
+Soy nueva en el desarrollo y aprendo cada día. Me apasiona construir
+cosas que resuelvan problemas reales de la gente.
